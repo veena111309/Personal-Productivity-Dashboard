@@ -73,6 +73,12 @@ const productivity =
         <p>Completed Tasks: {completedTasks}</p>
         <p>Pending Tasks: {pendingTasks}</p>
         <p>Productivity: {productivity}%</p>
+        <div className="progress-bar-container">
+  <div
+    className="progress-bar"
+    style={{ width: `${productivity}%` }}
+  ></div>
+</div>
       </div>
 
       <h3>Task List</h3>

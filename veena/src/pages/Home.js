@@ -1,14 +1,18 @@
 import { Link } from "react-router-dom";
+import "./Home.css";
 
 function Home() {
   return (
-    <div>
-      <h1>Welcome to Personal Productivity Dashboard</h1>
-      <p>Manage your daily tasks efficiently</p>
+    <div className="home-container">
+
+      <h1>Personal Productivity Dashboard</h1>
+
+      <p>Track your daily tasks and improve productivity</p>
 
       <Link to="/dashboard">
         <button>Go to Dashboard</button>
       </Link>
+
     </div>
   );
 }
